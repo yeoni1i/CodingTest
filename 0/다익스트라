@@ -9,11 +9,12 @@ using namespace std;
 
 typedef pair<int, int> edge;
 
-static int V, E, K;
-static vector<int> mdistance;
-static vector<bool> visited;
-static vector<vector<edge>> mlist;
-static priority_queue<edge, vector<edge>, greater<edge>> q;
+static int V, E, K; //전역변수
+static vector<int> mdistance; //현시점 최단거리 후보 저장 배열
+static vector<bool> visited; //최단 거리 확정 여부
+static vector<vector<edge>> mlist; //그래프 연결 정보 저장 인접리스트
+static priority_queue<edge, vector<edge>, greater<edge>> q; //우선순위큐(최소힙)
+
 
 int main() {
     ios::sync_with_stdio(false);
