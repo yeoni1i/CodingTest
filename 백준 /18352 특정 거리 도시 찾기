@@ -40,7 +40,8 @@ int main() {
 		cin >> A >> B;
 
 		graph[A].push_back(B);
-		graph[B].push_back(A);
+		//단방향조건이있으므로
+		//graph[B].push_back(A);
 	}
 
 	BFS(X);
