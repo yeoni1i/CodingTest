@@ -1,20 +1,13 @@
 #include <iostream>
 #include <vector>
 #include <queue>
-using namespace std;
-
-int main() {
-    int V, E, K;
-    cin >> V >> E >> K;
-#include <iostream>
-#include <vector>
-#include <queue>
 #include <climits>
-#include <functional>
-#include <utility>
+#include <functional> //비교함수 greater 사용을 위한 헤더
+#include <utility>   //pair, make_pair를 위한 헤더
 using namespace std;
 
 int main() {
+    //입력받아야 하는 데이터가 많은 문제에 사용
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
