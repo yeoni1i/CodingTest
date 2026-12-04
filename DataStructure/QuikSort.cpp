@@ -10,7 +10,7 @@ void quickSort(int start, int end) {
         return;
 
     // 피벗 및 포인터 설정
-    int pivot = A[(start + end) / 2];
+    int pivot = A[(start + end) / 2]; //균형잡힌 분할을 위해 피벗을 중간으로 설정
     int left = start;
     int right = end;
 
