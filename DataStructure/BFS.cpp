@@ -4,7 +4,7 @@
 using namespace std;
 
 vector<int> graph[1001];
-bool visited[1001];
+visited[1001];
 
 void BFS(int v) {
     queue<int> q;
@@ -18,6 +18,7 @@ void BFS(int v) {
 
         cout << newn << " ";
 
+        //A[i] 전부 방문할때까지 방문
         for (int i : A[newn]) {
             if (visited[i] == -1) {  // (1)
                 visited[i] = visited[newn] + 1;
