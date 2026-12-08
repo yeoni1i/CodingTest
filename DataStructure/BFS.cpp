@@ -20,8 +20,8 @@ void BFS(int v) {
 
         //A[i] 전부 방문할때까지 방문
         for (int i : A[newn]) {
-            if (visited[i] == -1) {  // (1)
-                visited[i] = visited[newn] + 1;
+            if (visited[i] == -1) {  
+                visited[i] = visited[newn] + 1; //방문처리
                 q.push(i);
             }
         }
