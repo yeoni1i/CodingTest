@@ -8,20 +8,20 @@ bool visited[1001];
 
 void BFS(int v) {
     queue<int> q;
-
     q.push(v);
-    visited[v] = true;
+
+    visited[v]++;
 
     while (!q.empty()) {
-        int cur = q.front();
+        int newn = q.front();
         q.pop();
 
-        cout << cur << " ";
+        cout << newn << " ";
 
-        for (int next : graph[cur]) {
-            if (!visited[next]) {
-                q.push(next);
-                visited[next] = true;
+        for (int i : A[newn]) {
+            if (visited[i] == -1) {  // (1)
+                visited[i] = visited[newn] + 1;
+                q.push(i);
             }
         }
     }
