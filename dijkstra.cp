@@ -2,9 +2,9 @@
 #include <vector>
 #include <queue>
 #include <limits.h>
-#include <algorithm>
+#include <algorithm> //fill: 배열 채우기에 사용 
 #include <functional>
-#include <utility>
+
 using namespace std;
 
 typedef pair<int, int> edge;
@@ -17,9 +17,7 @@ static priority_queue<edge, vector<edge>, greater<edge>> q; //우선순위큐(�
 
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(NULL);
-    cout.tie(NULL);
+
 
     // 1. 초기화
     cin >> V >> E >> K;
